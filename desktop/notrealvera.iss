@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{815FA97D-B182-5C6D-8790-E38E2B149A29}
 AppName=VeraChecks
 AppVersion={#AppVersion}
 AppVerName=VeraChecks {#AppVersion}
